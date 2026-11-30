@@ -1,0 +1,32 @@
+{
+  "name": "AVR MQTT Bridge",
+  "slug": "avrmqtt",
+  "version": "1.1.0",
+  "description": "Bridges a Denon/Marantz AVR (HTTP/telnet) to MQTT for Home Assistant",
+  "url": "https://github.com/kjack9/avrmqtt-addon",
+  "arch": ["amd64"],
+  "image": "ghcr.io/kjack9/avrmqtt:v1.1.0",
+  "startup": "application",
+  "boot": "auto",
+  "host_network": false,
+  "options": {
+    "avr_host": "10.0.104.11",
+    "avr_http_port": 8080,
+    "avr_telnet_port": 23,
+    "topic": "theater-avr",
+    "mqtt_broker": "core-mosquitto:1883",
+    "mqtt_user": "",
+    "mqtt_password": "",
+    "log_level": "info"
+  },
+  "schema": {
+    "avr_host": "str",
+    "avr_http_port": "int",
+    "avr_telnet_port": "int",
+    "topic": "str",
+    "mqtt_broker": "str",
+    "mqtt_user": "str",
+    "mqtt_password": "password",
+    "log_level": "str"
+  }
+}
