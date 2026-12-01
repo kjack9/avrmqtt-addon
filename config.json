@@ -1,11 +1,11 @@
 {
   "name": "AVR MQTT Bridge",
   "slug": "avrmqtt",
-  "version": "1.1.0",
+  "version": "v1.1.0",
   "description": "Bridges a Denon/Marantz AVR (HTTP/telnet) to MQTT for Home Assistant",
   "url": "https://github.com/kjack9/avrmqtt-addon",
   "arch": ["amd64"],
-  "image": "ghcr.io/kjack9/avrmqtt:v1.1.0",
+  "image": "ghcr.io/kjack9/avrmqtt",
   "startup": "application",
   "boot": "auto",
   "host_network": false,
