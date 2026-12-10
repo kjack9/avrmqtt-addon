@@ -18,6 +18,11 @@ func main() {
 		{"mqtt_broker", "MQTT_BROKER"},
 		{"mqtt_user", "MQTT_USER"},
 		{"mqtt_password", "MQTT_PASSWORD"},
+		// The binary's rconfig auto-env derives MQTT_TOPIC from the MQTTTopic
+		// field name; TOPIC is kept as a legacy alias but is not read by the
+		// binary. Mapping topic -> TOPIC only (v1.1.1) left the bridge on its
+		// default topic "avr" instead of the configured one.
+		{"topic", "MQTT_TOPIC"},
 		{"topic", "TOPIC"},
 		{"avr_host", "AVR_HOST"},
 		{"avr_http_port", "AVR_HTTP_PORT"},
